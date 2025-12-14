@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Tracking-ui/Tracking-ui.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="Tracking/Tracking.csproj" />
+</Solution>
